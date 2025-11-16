@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header {
+    background-color: #0b1216;
+    padding: 10px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: white;
+}
+header .name {
+    font-size: 2.0rem;
+}
+header nav {
+    margin-left: auto;
+}
+header img {
+    justify-content: center;
+    text-align: center;
+
+}
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+header nav ul a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+header nav ul a:hover {
+    color: #ff3c00;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem;
+}
+
+main section {
+    background: linear-gradient(90deg, #07111b 0%, #070b0f 100%);
+    color: #fff;
+    padding:2rem 1.7rem;
+    border-radius: 10px;
+    margin: 1.5rem 0;
+    box-shadow: 0 4px 10px rgba(3, 37, 76, 0.12);
+    border-left: 10px solid #ff3c00;
+}
+
+main section h2 {
+    margin: 0 0 1rem 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #ff3c00;
+}
+
+main section p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 1rem;
+    color: #e0e0e0;
+}
+
+main section ul {
+    padding-left: 1.5rem;
+    line-height: 1.8;
+}
+
+main section ul li {
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+    color: #e0e0e0;
+}
+
+main section ul li strong {
+    color: #ff3c00;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 600px) {
+    main {
+        padding: 1rem 0.75rem;
+    }
+
+    main section {
+        padding: 1.5rem 1rem;
+        margin: 1rem 0;
+    }
+
+    main section h2 {
+        font-size: 1.4rem;
+    }
+
+    main section p,
+    main section ul li {
+        font-size: 0.95rem;
+    }
+}
